@@ -1,0 +1,17 @@
+{
+  "title": "Global mean temperature smoothing and acceleration",
+  "upload_type": "software",
+  "description": "R and Python scripts for B-spline smoothing of adjusted global mean surface temperature series and estimation of warming rates and acceleration, with the accompanying monthly data file. Review the README for execution notes, data provenance, and licensing caveats before reuse.",
+  "creators": [
+    {
+      "name": "Stephenson, David B."
+    }
+  ],
+  "keywords": [
+    "global mean surface temperature",
+    "functional data analysis",
+    "B-splines",
+    "climate change",
+    "warming acceleration"
+  ]
+}
