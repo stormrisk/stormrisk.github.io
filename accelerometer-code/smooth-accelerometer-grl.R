@@ -8,7 +8,10 @@ library(fda)
 library(sandwich)
 library(RCurl)
 
-# Read in the monthly mean GMST data from Foster and Ramstorf (2026)
+# Read in the monthly mean GMST data from 
+# Foster, G., and Rahmstorf, S. (2026). Global warming has accelerated significantly. Geophysical Research Letters, 53, e2025GL118804. 
+# https://doi.org/10.1029/2025GL118804
+
 dat=read.csv("GMST_adjusted_clean.csv",header=TRUE)
 dat=data.frame(dat)
 n=nrow(dat)
@@ -42,7 +45,8 @@ dsource=paste(datasource,adjustment,sep="")
 y_obs = dat[,dsource]
 
 # Find optimal smoothing parameter (lambda) by minimising GCV with a 4th degree penalty
-# Lfd_pen=4
+Lfd_pen=4
+t_grid <- seq(min(t_obs), max(t_obs), length.out = n)
 # loglam_grid <- seq(-3,6, by = 0.01)
 # gcv_scores <- numeric(length(loglam_grid))
 #
